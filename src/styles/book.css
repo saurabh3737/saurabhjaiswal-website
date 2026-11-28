@@ -870,3 +870,77 @@
     min-height: 180px;
   }
 }
+/* =========================================
+   BOOK HERO — COVER IMAGE
+   ========================================= */
+
+.book-hero-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.book-hero-cover-wrap {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+}
+
+.book-hero-cover-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 12% 14%;
+  z-index: 0;
+
+  border-radius: 50%;
+
+  background: rgba(var(--accent-rgb), 0.22);
+
+  filter: blur(60px);
+}
+
+.book-hero-cover {
+  position: relative;
+  z-index: 1;
+
+  width: min(100%, 270px);
+  height: auto;
+
+  filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.45));
+}
+
+/* Under the cover the quote becomes a slim card: quote and author only. */
+.book-hero-visual .book-hero-panel {
+  padding: 22px 26px;
+}
+
+.book-hero-visual .book-panel-label,
+.book-hero-visual .book-panel-line,
+.book-hero-visual .book-hero-panel p {
+  display: none;
+}
+
+.book-hero-visual .book-hero-panel blockquote {
+  margin: 0;
+
+  font-size: clamp(18px, 1.45vw, 21px);
+}
+
+.book-hero-visual .book-panel-author {
+  margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+  .book-hero-visual {
+    order: -1;
+  }
+
+  .book-hero-cover {
+    width: min(62vw, 300px);
+  }
+
+  .book-hero-visual .book-hero-panel {
+    display: none;
+  }
+}

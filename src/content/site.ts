@@ -61,6 +61,7 @@ export const site = {
     portrait: "/images/about/saurabh-jaiswal-portrait.jpg",
     bookCover: "/images/book/ai-for-real-work-3d_old2.png",
     aimatesMug: "/images/brand/aimates-mug.png",
+    aimatesHome: "/images/aimates/aimates-home.jpg",
     speakingTsair: "/images/speaking/tsair-paris-2026.jpg",
     guitar: "/images/about/saurabh-guitar.jpg",
   },

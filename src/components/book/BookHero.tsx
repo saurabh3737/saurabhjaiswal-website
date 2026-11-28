@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -68,6 +69,19 @@ export default function BookHero() {
           </div>
         </div>
 
+        <div className="book-hero-visual">
+          <div className="book-hero-cover-wrap">
+            <Image
+              src={site.images.bookCover}
+              alt="AI for Real Work: How to Think, Decide, and Build with AI — book by Saurabh Jaiswal"
+              width={1024}
+              height={1536}
+              priority
+              sizes="(max-width: 620px) 60vw, (max-width: 900px) 40vw, 30vw"
+              className="book-hero-cover"
+            />
+          </div>
+
         <div className="surface-card book-hero-panel">
           <div className="book-panel-label">
             AI FOR REAL WORK
@@ -94,6 +108,7 @@ export default function BookHero() {
           <div className="book-panel-author">
             Saurabh Jaiswal
           </div>
+        </div>
         </div>
       </div>
     </section>

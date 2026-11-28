@@ -1,8 +1,11 @@
+import Image from "next/image";
 import {
   ArrowRight,
   ExternalLink,
   Network,
 } from "lucide-react";
+
+import { site } from "@/content/site";
 
 export default function AIMatesHero() {
   return (
@@ -66,6 +69,24 @@ export default function AIMatesHero() {
         </div>
 
         <div className="surface-card aimates-hero-panel">
+          <a
+            href="https://www.aimates.org"
+            target="_blank"
+            rel="noreferrer"
+            className="aimates-browser"
+            aria-label="Open aimates.org"
+          >
+            <Image
+              src={site.images.aimatesHome}
+              alt="The aimates.org home page: Your AI Ecosystem Starts Here — learn, build, connect, grow, work, discover and contribute with AI"
+              width={1600}
+              height={951}
+              priority
+              sizes="(max-width: 900px) 92vw, 40vw"
+              className="aimates-browser-shot"
+            />
+          </a>
+
           <div className="aimates-panel-label">
             THE AIMATES ECOSYSTEM
           </div>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Compass, Presentation, Rocket, UsersRound } from "lucide-react";
 
 const ways = [
@@ -10,7 +11,17 @@ const ways = [
 // Hero panel for /work-with-me — same visual style as the Experience hero panel.
 export default function WorkWithMePanel() {
   return (
-    <div className="experience-hero-panel">
+    <div className="experience-hero-panel wwm-hero-panel">
+      <Image
+        src="/images/work-with-me/saurabh-aimates-workshop.jpg"
+        alt="Saurabh Jaiswal running an AI consulting workshop with a client team"
+        width={1200}
+        height={1204}
+        priority
+        sizes="(max-width: 900px) 92vw, 40vw"
+        className="wwm-hero-photo"
+      />
+
       <div className="experience-panel-kicker">Ways to work together</div>
 
       <div className="experience-signal-grid">

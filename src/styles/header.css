@@ -228,15 +228,16 @@
 }
 
 @media (max-width: 620px) {
-  .header-cta span {
+  /* CV and "Book a call" are in the mobile menu; the header keeps
+     only the theme switch and the menu button so it fits on phones. */
+  .header-actions .header-cv,
+  .header-actions .header-cta {
     display: none;
   }
+}
 
-  .header-cta {
-    width: 44px;
-
-    padding: 0;
-
-    justify-content: center;
+@media (max-width: 380px) {
+  .brand-name {
+    font-size: 21px;
   }
 }

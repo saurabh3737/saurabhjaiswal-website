@@ -714,3 +714,47 @@ html[data-theme="executive-light"]
     object-position: right center;
   }
 }
+
+/* =========================================
+   PHONES AND SMALL TABLETS (<= 900px)
+   The photo sits on top at its natural 3:2 shape, full width,
+   with no empty space above it, and fades into the page below.
+   (.hero-section prefix: responsive.css loads later and must not win.)
+   ========================================= */
+
+@media (max-width: 900px) {
+  .hero-section .hero-media {
+    order: -1;
+
+    min-height: 0;
+    height: auto;
+
+    aspect-ratio: 1537 / 1023;
+
+    margin: 0 -16px;
+  }
+
+  .hero-section .hero-composition {
+    inset: 0;
+  }
+
+  .hero-section .hero-composition-image {
+    object-fit: cover;
+
+    object-position: center top;
+  }
+
+  .hero-composition-left-fade,
+  html[data-theme="executive-light"] .hero-composition-left-fade {
+    background:
+      linear-gradient(
+        to top,
+        var(--background) 0%,
+        transparent 22%
+      );
+  }
+
+  .hero-section .hero-content {
+    padding-top: 22px;
+  }
+}

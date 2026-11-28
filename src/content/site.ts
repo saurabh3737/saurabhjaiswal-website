@@ -2,12 +2,12 @@ export const site = {
   name: "Saurabh Jaiswal",
   url: "https://saurabhjaiswal.com",
 
-  role: "Freelance AI Consultant & AI Strategy Advisor",
+  role: "AIMates Founder | Author, AI for Real Work",
   skills: "AI · Python · AWS · Azure · GenAI",
   tagline: "AI strategy that ships to production.",
 
   description:
-    "Saurabh Jaiswal is a freelance AI consultant and AI strategy advisor based in Belgium, working worldwide. 15+ years across AI, Python, AWS and Azure for Amazon, KBC, ING, JPMorgan Chase and DRDO research. Founder of AIMates and author of AI for Real Work.",
+    "AI Strategist & Architect. Freelance AI consultant in Belgium, founder of AIMates and author of AI for Real Work. 15+ years in AI, Python, AWS and Azure for Amazon, KBC, ING, JPMorgan Chase and DRDO research.",
 
   email: "saurabh.jaiswal37@gmail.com",
 

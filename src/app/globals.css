@@ -53,3 +53,23 @@ a {
   max-width: 1480px;
   margin-inline: auto;
 }
+
+/* These must come after the base rule above (imports load first),
+   otherwise phones and tablets keep the 140px desktop margins. */
+@media (max-width: 1180px) {
+  .site-shell {
+    width: min(calc(100% - 44px), 1180px);
+  }
+}
+
+@media (max-width: 900px) {
+  .site-shell {
+    width: calc(100% - 32px);
+  }
+}
+
+/* Safety net: nothing may make the page scroll sideways on phones. */
+html,
+body {
+  overflow-x: clip;
+}
